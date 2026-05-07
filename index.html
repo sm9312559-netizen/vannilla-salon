@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Vannilla Salon — a luxury beauty parlor for flawless makeup, elegant hair styling, and indulgent spa experiences."
+    />
+    <title>Vannilla Salon | Luxury Beauty Parlor</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Theme Initialization (Prevents Flash) -->
+    <script>
+      (function() {
+        const theme = localStorage.getItem('theme') || 'light';
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+      <div class="preloader__content">
+        <div class="preloader__logo">VS</div>
+        <div class="preloader__line"></div>
+      </div>
+    </div>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="home">
+      <nav class="nav container" aria-label="Primary">
+        <a class="brand" href="#home" aria-label="Vannilla Salon home">
+          <h2 class="text-logo">Vannilla Salon</h2>
+        </a>
+
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+        </button>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+        </button>
+
+        <div class="nav-links" id="nav-links">
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#location">Location</a>
+          <a href="#contact">Contact</a>
+          <a class="btn btn--sm btn--gold" href="#contact">Book Appointment</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero__overlay"></div>
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <p class="eyebrow hero-anim">Luxury salon experience</p>
+            <h1 class="hero-anim">Luxury Beauty Experience <br> in Mumbai</h1>
+            <p class="lead hero-anim">
+              Hair, Skin & Bridal Experts
+            </p>
+
+            <div class="hero__cta hero-anim">
+              <a class="btn btn--gold" href="#contact">Book Appointment</a>
+              <a class="btn btn--whatsapp" href="https://wa.me/919769107114" target="_blank">
+                <svg width="20" height="20" viewBox="0 0 32 32" fill="currentColor">
+                  <path d="M19.11 17.36c-.28-.14-1.64-.81-1.9-.9-.26-.09-.45-.14-.64.14-.19.28-.73.9-.9 1.08-.17.19-.33.21-.61.07-.28-.14-1.2-.44-2.28-1.39-.84-.75-1.4-1.68-1.57-1.96-.16-.28-.02-.43.12-.57.12-.12.28-.33.42-.5.14-.17.19-.28.28-.47.09-.19.05-.35-.02-.5-.07-.14-.64-1.54-.88-2.11-.23-.55-.47-.47-.64-.48h-.55c-.19 0-.5.07-.76.35-.26.28-1 1-1 2.43s1.02 2.82 1.16 3.02c.14.19 2 3.05 4.85 4.28.68.29 1.21.46 1.62.59.68.22 1.31.19 1.8.12.55-.08 1.64-.67 1.88-1.32.23-.65.23-1.2.16-1.32-.07-.12-.26-.19-.54-.33Z" />
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M16 3C8.82 3 3 8.72 3 15.78c0 2.28.62 4.41 1.7 6.26L3 29l7.15-1.64c1.77.96 3.81 1.5 5.98 1.5 7.18 0 13-5.72 13-12.78C29.13 8.72 23.18 3 16 3Zm0 23.4c-2.02 0-3.89-.58-5.47-1.58l-.39-.24-4.24.97.98-4.06-.26-.41c-1.1-1.7-1.73-3.72-1.73-5.92C4.89 9.91 9.9 4.96 16 4.96c6.1 0 11.11 4.95 11.11 11.02S22.1 26.4 16 26.4Z" />
+                </svg>
+                WhatsApp Chat
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="hero__scroll">
+          <div class="mouse"></div>
+          <span>Scroll</span>
+        </div>
+      </section>
+
+      <section class="section section--services" id="services">
+        <div class="container">
+          <div class="section__head reveal-up">
+            <span class="eyebrow">Expertise</span>
+            <h2>Our Signature Services</h2>
+            <p>
+              Experience the pinnacle of luxury with our curated beauty treatments,
+              designed to enhance your natural radiance.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <!-- Hair Services -->
+            <article class="service-card reveal-left">
+              <div class="service-card__image">
+                <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1000&auto=format&fit=crop" alt="Hair Services">
+              </div>
+              <div class="service-card__icon">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/><path d="M12 9v2"/><path d="M12 13v2"/><path d="M9 12h2"/><path d="M13 12h2"/></svg>
+              </div>
+              <div class="service-card__content">
+                <h3>Hair Services</h3>
+                <p>From precision cuts to couture coloring and revitalizing spas.</p>
+                <div class="service-card__footer">
+                  <span class="price">Starting from ₹999</span>
+                  <a href="#contact" class="link-arrow">Book Now <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Skin Care -->
+            <article class="service-card reveal-left reveal-delay-1">
+              <div class="service-card__image">
+                <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1000&auto=format&fit=crop" alt="Skin Care">
+              </div>
+              <div class="service-card__icon">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <div class="service-card__content">
+                <h3>Skin Care</h3>
+                <p>Bespoke facials and advanced treatments for a flawless glow.</p>
+                <div class="service-card__footer">
+                  <span class="price">Starting from ₹1,499</span>
+                  <a href="#contact" class="link-arrow">Book Now <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Bridal Makeup -->
+            <article class="service-card reveal-left reveal-delay-2">
+              <div class="service-card__image">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=1000&auto=format&fit=crop" alt="Bridal Makeup">
+              </div>
+              <div class="service-card__icon">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </div>
+              <div class="service-card__content">
+                <h3>Bridal Makeup</h3>
+                <p>Ethereal bridal looks tailored for your most special moments.</p>
+                <div class="service-card__footer">
+                  <span class="price">Starting from ₹15,000</span>
+                  <a href="#contact" class="link-arrow">Book Now <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Nail Art -->
+            <article class="service-card reveal-left reveal-delay-3">
+              <div class="service-card__image">
+                <img src="assets/neil art.jpg" alt="Nail Artistry">
+              </div>
+              <div class="service-card__icon">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12 3 1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3Z"/>
+                </svg>
+              </div>
+              <div class="service-card__content">
+                <h3>Nail Art</h3>
+                <p>Sophisticated nail extensions and intricate artistic designs.</p>
+                <div class="service-card__footer">
+                  <span class="price">Starting from ₹799</span>
+                  <a href="#contact" class="link-arrow">Book Now <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Before & After Comparison -->
+      <section class="section section--comparison">
+        <div class="container">
+          <div class="section__head reveal-up">
+            <span class="eyebrow">Results</span>
+            <h2>Transformation</h2>
+            <p>Slide to witness the stunning results of our premium beauty rituals.</p>
+          </div>
+
+          <div class="comparison-slider reveal-up">
+            <div class="comparison-before">
+              <img src="https://images.unsplash.com/photo-1522337360788-8b13df772ad5?q=80&w=1000&auto=format&fit=crop" alt="Before treatment">
+              <span class="comparison-label label-before">Before</span>
+            </div>
+            <div class="comparison-after">
+              <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?q=80&w=1000&auto=format&fit=crop" alt="After treatment">
+              <span class="comparison-label label-after">After</span>
+            </div>
+            <div class="comparison-handle">
+              <div class="handle-line"></div>
+              <div class="handle-circle">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--reviews" id="reviews">
+        <div class="container">
+          <div class="section__head">
+            <h2>What Our Clients Say</h2>
+            <p>
+              Real stories from our guests — thoughtful artistry, premium products,
+              and a luxury finish that lasts.
+            </p>
+          </div>
+
+          <div class="testimonial-slider">
+            <div class="slider-track">
+              <!-- Review 1 -->
+              <article class="review-card">
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">
+                  “My bridal makeup was flawless from ceremony to reception. The base
+                  looked like skin, the glow was elegant, and every detail photographed
+                  beautifully.”
+                </p>
+                <div class="reviewer">
+                  <div class="reviewer-avatar">AD</div>
+                  <div class="reviewer-meta">
+                    <span class="reviewer-name">Anjali Desai</span>
+                    <span class="reviewer-role">Bridal Makeup</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review 2 -->
+              <article class="review-card">
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">
+                  “The hair spa and styling felt truly premium. My hair was silky,
+                  smooth, and the finish had that salon-perfect shine for days.”
+                </p>
+                <div class="reviewer">
+                  <div class="reviewer-avatar">PS</div>
+                  <div class="reviewer-meta">
+                    <span class="reviewer-name">Priya Sharma</span>
+                    <span class="reviewer-role">Hair Spa</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review 3 -->
+              <article class="review-card">
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">
+                  “I booked a luxury facial and walked out radiant. The ambiance was
+                  calming, the products felt high-end, and my skin looked refreshed
+                  instantly.”
+                </p>
+                <div class="reviewer">
+                  <div class="reviewer-avatar">RK</div>
+                  <div class="reviewer-meta">
+                    <span class="reviewer-name">Riya Kapoor</span>
+                    <span class="reviewer-role">Luxury Facial</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+            
+            <div class="slider-dots">
+              <span class="dot active" data-index="0"></span>
+              <span class="dot" data-index="1"></span>
+              <span class="dot" data-index="2"></span>
+            </div>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--gallery" id="gallery">
+        <div class="container">
+          <div class="section__head reveal-up">
+            <span class="eyebrow">Artistry</span>
+            <h2>Our Gallery</h2>
+            <p>
+              A glimpse into our transformation artistry — refined looks, luminous skin, and
+              flawless finishes crafted with precision.
+            </p>
+          </div>
+
+          <div class="gallery-grid" aria-label="Our Gallery">
+            <div class="gallery-item reveal-scale" data-category="Makeup">
+              <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=1000&auto=format&fit=crop" alt="Bridal Transformation" class="gallery-img">
+              <div class="gallery-overlay">
+                <span>View Project</span>
+              </div>
+            </div>
+            <div class="gallery-item reveal-scale reveal-delay-1" data-category="Hair">
+              <img src="https://images.unsplash.com/photo-1522337094846-8a818192de1f?q=80&w=1000&auto=format&fit=crop" alt="Couture Hair Styling" class="gallery-img">
+              <div class="gallery-overlay">
+                <span>View Project</span>
+              </div>
+            </div>
+            <div class="gallery-item reveal-scale reveal-delay-2" data-category="Spa">
+              <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=1000&auto=format&fit=crop" alt="Luxury Spa Ritual" class="gallery-img">
+              <div class="gallery-overlay">
+                <span>View Project</span>
+              </div>
+            </div>
+            <div class="gallery-item reveal-scale reveal-delay-3" data-category="Makeup">
+              <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=1000&auto=format&fit=crop" alt="Elegant Evening Look" class="gallery-img">
+              <div class="gallery-overlay">
+                <span>View Project</span>
+              </div>
+            </div>
+            <div class="gallery-item reveal-scale reveal-delay-4" data-category="Hair">
+              <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?q=80&w=1000&auto=format&fit=crop" alt="Modern Hair Cut" class="gallery-img">
+              <div class="gallery-overlay">
+                <span>View Project</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lightbox Modal -->
+      <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button class="lightbox__close" aria-label="Close Lightbox">&times;</button>
+        <div class="lightbox__content">
+          <img src="" alt="" class="lightbox__img">
+          <div class="lightbox__caption"></div>
+        </div>
+      </div>
+
+      <section class="section section--booking" id="contact">
+        <div class="container booking-container">
+          <div class="booking-content reveal-left">
+            <span class="eyebrow">Reservation</span>
+            <h2>Book Your Experience</h2>
+            <p>
+              Select your preferred service and time. Our concierge will confirm
+              your appointment within minutes.
+            </p>
+            
+            <div class="booking-info">
+              <div class="info-item">
+                <span class="info-label">Call Us</span>
+                <span class="info-value">+91 97691 07114</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Visit Us</span>
+                <span class="info-value">Luxury Heights, Bandra, Mumbai</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-wrapper reveal-right">
+            <form id="booking-form" class="booking-form" aria-label="Appointment form">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="E.g. Anjali Desai" required />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 00000 00000" required />
+              </div>
+
+              <div class="form-group">
+                <label for="service">Desired Service</label>
+                <select id="service" name="service" required>
+                  <option value="" selected disabled>Select a treatment</option>
+                  <option>Hair Styling & Couture</option>
+                  <option>Advanced Skin Care</option>
+                  <option>Bridal Transformation</option>
+                  <option>Nail Artistry</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="date">Preferred Date</label>
+                  <input type="date" id="date" name="date" required />
+                </div>
+                <div class="form-group">
+                  <label for="time">Preferred Time</label>
+                  <input type="time" id="time" name="time" required />
+                </div>
+              </div>
+
+              <button class="btn btn--gold btn--full" type="submit">
+                Request Appointment
+              </button>
+            </form>
+
+            <div id="form-success" class="form-success" aria-hidden="true">
+              <div class="success-icon">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </div>
+              <h3>Request Sent!</h3>
+              <p>We've received your request and will contact you shortly to confirm.</p>
+              <button class="btn btn--ghost btn--sm" onclick="location.reload()">New Booking</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+      <section class="section section--instagram" id="instagram">
+        <div class="container">
+          <div class="section__head reveal-up">
+            <span class="eyebrow">Social</span>
+            <h2>On Instagram</h2>
+            <p>Join our community for daily beauty inspiration, transformation stories, and exclusive behind-the-scenes content.</p>
+          </div>
+
+          <div class="instagram-grid">
+            <a href="https://instagram.com" target="_blank" class="instagram-item reveal-up">
+              <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=800&auto=format&fit=crop" alt="Instagram Post 1">
+              <div class="instagram-overlay">
+                <div class="ig-meta">
+                  <span>❤️ 245</span>
+                  <span>💬 12</span>
+                </div>
+              </div>
+            </a>
+            <a href="https://instagram.com" target="_blank" class="instagram-item reveal-up reveal-delay-1">
+              <img src="https://images.unsplash.com/photo-1616391182219-e080b4d1043a?q=80&w=800&auto=format&fit=crop" alt="Instagram Post 2">
+              <div class="instagram-overlay">
+                <div class="ig-meta">
+                  <span>❤️ 312</span>
+                  <span>💬 18</span>
+                </div>
+              </div>
+            </a>
+            <a href="https://instagram.com" target="_blank" class="instagram-item reveal-up reveal-delay-2">
+              <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=800&auto=format&fit=crop" alt="Instagram Post 3">
+              <div class="instagram-overlay">
+                <div class="ig-meta">
+                  <span>❤️ 198</span>
+                  <span>💬 9</span>
+                </div>
+              </div>
+            </a>
+            <a href="https://instagram.com" target="_blank" class="instagram-item reveal-up reveal-delay-3">
+              <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=800&auto=format&fit=crop" alt="Instagram Post 4">
+              <div class="instagram-overlay">
+                <div class="ig-meta">
+                  <span>❤️ 421</span>
+                  <span>💬 25</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="instagram-footer reveal-up">
+            <a href="https://instagram.com" target="_blank" class="btn btn--gold">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right: 10px;">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              Follow @vannilla_salon
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--maps" id="location">
+        <div class="container maps-container">
+          <div class="maps-content reveal-left">
+            <span class="eyebrow">Location</span>
+            <h2>Find Us in Mumbai</h2>
+            <p>
+              Located in the heart of Bandra, our flagship salon offers a peaceful
+              escape from the bustling city.
+            </p>
+            
+            <div class="location-details">
+              <div class="detail-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <div class="detail-text">
+                  <strong>Address</strong>
+                  <p>102, Luxury Heights, Waterfield Road, Bandra West, Mumbai - 400050</p>
+                  <a href="https://maps.app.goo.gl/x9Qh4Gijinp1YC8p8?g_st=aw" target="_blank" class="link-arrow" style="margin-top: 0.5rem; display: inline-flex;">Get Directions <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 4px;"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <div class="detail-text">
+                  <strong>Contact</strong>
+                  <p>+91 97691 07114<br>hello@vannillasalon.com</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-wrapper reveal-right">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.835749718442!2d72.82767151543781!3d19.060166257121656!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c91130392c07%3A0x11029c9164b360f2!2sBandra%20West%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1651752485663!5m2!1sen!2sin" 
+              width="100%" 
+              height="450" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </section>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <p class="footer__copy">
+          © <span id="year"></span> Vannilla Salon. All rights reserved.
+        </p>
+        <div class="footer__links" aria-label="Social links">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Pinterest">Pinterest</a>
+        </div>
+      </div>
+    </footer>
+    <!-- Offer Modal -->
+    <div id="offer-modal" class="modal-overlay" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Close offer">&times;</button>
+        <div class="modal-body">
+          <span class="eyebrow">Limited Time</span>
+          <h2>Exclusive Offer</h2>
+          <div class="discount-badge">20% OFF</div>
+          <p>Get 20% off on your first Bridal Transformation or Luxury Spa Ritual. Valid for this week only!</p>
+          <a href="#contact" class="btn btn--gold btn--full modal-cta">Claim My Discount</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sticky Bottom Bar (Mobile) -->
+    <div class="sticky-bar" id="booking-bar">
+      <div class="sticky-bar__container">
+        <a href="tel:+919769107114" class="sticky-btn btn--call">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span>Call</span>
+        </a>
+        <a href="#contact" class="sticky-btn btn--main">
+          <span>Book Appointment</span>
+        </a>
+        <a href="https://wa.me/919769107114?text=Hi,%20I%20want%20to%20book%20an%20appointment" class="sticky-btn btn--whatsapp-bar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .004 5.408 0 12.044c0 2.12.554 4.189 1.602 6.01L0 24l6.117-1.604a11.803 11.803 0 005.931 1.597h.005c6.634 0 12.045-5.409 12.049-12.045.002-3.216-1.25-6.239-3.525-8.514z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/919769107114?text=Hi,%20I%20want%20to%20book%20an%20appointment"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat on WhatsApp"
+      title="Chat on WhatsApp"
+    >
+      <svg
+        width="26"
+        height="26"
+        viewBox="0 0 32 32"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <path
+          fill="currentColor"
+          d="M19.11 17.36c-.28-.14-1.64-.81-1.9-.9-.26-.09-.45-.14-.64.14-.19.28-.73.9-.9 1.08-.17.19-.33.21-.61.07-.28-.14-1.2-.44-2.28-1.39-.84-.75-1.4-1.68-1.57-1.96-.16-.28-.02-.43.12-.57.12-.12.28-.33.42-.5.14-.17.19-.28.28-.47.09-.19.05-.35-.02-.5-.07-.14-.64-1.54-.88-2.11-.23-.55-.47-.47-.64-.48h-.55c-.19 0-.5.07-.76.35-.26.28-1 1-1 2.43s1.02 2.82 1.16 3.02c.14.19 2 3.05 4.85 4.28.68.29 1.21.46 1.62.59.68.22 1.31.19 1.8.12.55-.08 1.64-.67 1.88-1.32.23-.65.23-1.2.16-1.32-.07-.12-.26-.19-.54-.33Z"
+        />
+        <path
+          fill="currentColor"
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M16 3C8.82 3 3 8.72 3 15.78c0 2.28.62 4.41 1.7 6.26L3 29l7.15-1.64c1.77.96 3.81 1.5 5.98 1.5 7.18 0 13-5.72 13-12.78C29.13 8.72 23.18 3 16 3Zm0 23.4c-2.02 0-3.89-.58-5.47-1.58l-.39-.24-4.24.97.98-4.06-.26-.41c-1.1-1.7-1.73-3.72-1.73-5.92C4.89 9.91 9.9 4.96 16 4.96c6.1 0 11.11 4.95 11.11 11.02S22.1 26.4 16 26.4Z"
+        />
+      </svg>
+    </a>
+    <script>
+      // Theme Toggle Support (Works without module)
+      document.addEventListener('DOMContentLoaded', () => {
+        const themeToggle = document.querySelector("#theme-toggle");
+        if (themeToggle) {
+          themeToggle.addEventListener("click", () => {
+            let theme = document.documentElement.getAttribute("data-theme");
+            theme = (theme === "dark") ? "light" : "dark";
+            document.documentElement.setAttribute("data-theme", theme);
+            localStorage.setItem("theme", theme);
+          });
+        }
+      });
+    </script>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
